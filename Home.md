@@ -54,6 +54,9 @@ FreeDSP-G consists of two PCBs: a "POT-SWITCH" board and a "MAIN" board.
 
 ![IMG_7647](https://github.com/user-attachments/assets/978784f0-e5aa-48ea-b605-b8384dd3a289)
 
+# Software
+You can access the hardware in the following chart.  
+<img width="800" alt="スクリーンショット 2025-03-22 0 51 38" src="https://github.com/user-attachments/assets/b4fe0934-641b-4177-a886-89a44acb4425" />
 
 
 
