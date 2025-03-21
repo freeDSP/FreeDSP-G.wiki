@@ -33,7 +33,10 @@ If you create your original firmware, you can fork the branch and you'll be able
 * Triodizer Head Amplifier with bypass option
 * USBi 10P IDC pin-Header with Shoruld
 
-# Hardware
+# Hardware  
+![FreeDSP-G_BlockDiagram](https://github.com/user-attachments/assets/717f7a03-a0c0-40c1-b771-bf32eabb7ed4)
+
+
 FreeDSP-G consists of two PCBs: a "POT-SWITCH" board and a "MAIN" board.  
 ### POT-SWITCH BOARD  
 ![POT_SWITCH_TopView](https://github.com/user-attachments/assets/3f131168-a483-40ab-be9c-44a0d04b4568)
