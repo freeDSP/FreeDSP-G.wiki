@@ -34,16 +34,24 @@ If you create your original firmware, you can fork the branch and you'll be able
 * USBi 10P IDC pin-Header with Shoruld
 
 # Hardware
-FreeDSP-G consists of two PCBs: a "POT-SWITCH" board and a "MAIN" board.
-POT-SWITCH BOARD  
+FreeDSP-G consists of two PCBs: a "POT-SWITCH" board and a "MAIN" board.  
+### POT-SWITCH BOARD  
 ![POT_SWITCH_TopView](https://github.com/user-attachments/assets/3f131168-a483-40ab-be9c-44a0d04b4568)
 
-MAIN BOARD
- 
+### MAIN BOARD   
 ![FreeDSP-G_ImageView](https://github.com/user-attachments/assets/d23ec066-8cc3-4276-875c-eb7d2101712c)
  
-STACKED
+### STACKED
 ![FreeDSP-G_RightFrontView](https://github.com/user-attachments/assets/96aa483b-7f2d-4e0a-8c21-3e5996fd2954)
+
+### Enclosure Construction
+![IMG_7641](https://github.com/user-attachments/assets/7021ed72-22db-4c6e-888d-2f88c96153e0)
+  
+![IMG_7642](https://github.com/user-attachments/assets/8dd69c23-bf5f-4a31-b5f9-35cc26ad950a)  
+
+![IMG_7647](https://github.com/user-attachments/assets/978784f0-e5aa-48ea-b605-b8384dd3a289)
+
+
 
 
 
