@@ -109,7 +109,6 @@ Bluetooth connection feature will be supported soon. Currently, this block is no
   
 ![IMG_7642](https://github.com/user-attachments/assets/8dd69c23-bf5f-4a31-b5f9-35cc26ad950a)  
 
-![IMG_7647](https://github.com/user-attachments/assets/978784f0-e5aa-48ea-b605-b8384dd3a289)
 
 # Software
 You can access the hardware in the following chart.  
