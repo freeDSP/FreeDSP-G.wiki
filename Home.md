@@ -46,7 +46,7 @@ Seven rotary potentiometers have each de-multiplexed AUX-ADC paths to DSP-embedd
 ![スクリーンショット 2025-03-23 12 55 25](https://github.com/user-attachments/assets/99a0596c-992d-4f01-a69f-53b382871161)  
   
 Two of three foot switches have an A/B latch selector circuit to select the DSP algorithm and potentiometers.   
-The rest of the foot switch has an alternate flip-plop circuit for switching the effect on/off.
+The rest of the foot switch has an alternate flip-flop circuit for switching the effect on/off.
 C24 and C25 are provided for default selection.  
 ![スクリーンショット 2025-03-23 13 03 19](https://github.com/user-attachments/assets/86721ea6-78b3-45ac-9877-0fc993870da5)  
   
