@@ -24,14 +24,14 @@ If you create your original firmware, you can fork the branch and you'll be able
 * 3 Momentary-ON Footswitches with LED indicator
 * Optical S/PDIF Input and Output
 * 3.5mm Stereo Analog signal Input with plug insert detection and rotary volume control feature.
-* USB-C Audio Input (44.1kHZ/48kHz)
+* USB-C Audio Input (44.1kHz/48kHz)
 * Embedded BM83 Bluetooth Audio Interface (Option)
 * BGM mix level control (POT-7)
 * DSP reset button
 * Selfboot disable jumper
-* Brite(Hi-Boost) Jumper
+* Bright(Hi-Boost) Jumper
 * Triodizer Head Amplifier with bypass option
-* USBi 10P IDC pin-Header with Shoruld
+* USBi 10P IDC pin-Header with shroud
 
 # Hardware  
 ![ChassisRendering-5](https://github.com/user-attachments/assets/305fcc7a-9cec-4e19-bd10-931d30ba2414)
@@ -61,7 +61,7 @@ There was some crosstalk between the MPxx GPIO pin and AUX-ADC. So you should be
   
 **PLUG INSERTION DETECTING CIRCUIT**  
 ![スクリーンショット 2025-03-23 13 54 10](https://github.com/user-attachments/assets/47036ac2-2dea-4722-880f-ec19f964e1cd)  
-Weak pull-up GPIO goes high if the phone plug is inserted.  Acknowledging those statuses, then you can mute unused inputs.
+Weak pull-up GPIO goes high if the phone plug is inserted.  By acknowledging those statuses, you can mute unused inputs.
   
   
 **HEAD AMPLIFIER**  
@@ -83,7 +83,7 @@ This jumper is provided for the zombie junk-code written EEPROM issues. If you f
 
 **BOOT EEPROM CONFIGURATION CIRCUIT**  
 ![スクリーンショット 2025-03-23 14 21 52](https://github.com/user-attachments/assets/5d7ddf63-14f3-4e8d-9eb0-a5e0ddb0795b)  
-Using I2C for programming the DSP. Normally the USB-Host device XIAO RP2040 board is connected. And it's I2C bus is connected to DSP. But if you connect the USBi to J13, an I2C path from RP2040 will be cut.  
+Using I2C for programming the DSP. Normally the USB-Host device XIAO RP2040 board is connected. And its I2C bus is connected to DSP. But if you connect the USBi to J13, an I2C path from RP2040 will be cut.  
 
 **USB AUDIO INPUT**  
 ![スクリーンショット 2025-03-23 14 36 52](https://github.com/user-attachments/assets/63aa6749-95d9-4619-802d-7c66447f151a)  
@@ -111,7 +111,7 @@ Bluetooth connection feature will be supported soon. Currently, this block is no
 
 
 # Software
-You can access the hardware stated in the following chart.  
+You can access the hardware noted in the chart below.  
 <img width="1181" alt="スクリーンショット 2025-03-22 22 06 15" src="https://github.com/user-attachments/assets/d6853385-a846-46c6-8c1b-6da0f24d87fd" />
 
 
