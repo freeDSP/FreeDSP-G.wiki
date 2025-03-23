@@ -39,7 +39,8 @@ If you create your original firmware, you can fork the branch and you'll be able
 
 FreeDSP-G consists of two PCBs: a "POT-SWITCH" board and a "MAIN" board.  
 ### POT-SWITCH BOARD  
-![POT_SWITCH_TopView](https://github.com/user-attachments/assets/3f131168-a483-40ab-be9c-44a0d04b4568)
+![POT_SWITCH_TopView](https://github.com/user-attachments/assets/3f131168-a483-40ab-be9c-44a0d04b4568)  
+[POT/SWITCH BOARD SCHEMATIC CIRCUIT DIAGRAM](https://github.com/freeDSP/FreeDSP-G/blob/23db1432d813b2801ccf0c4e32dafa84aae16835/kiCAD/FreeDSP-G_POT-SWITCH/POT_SWITCH_Schematic_0v2.pdf)
   
 Seven rotary potentiometers have each de-multiplexed AUX-ADC paths to DSP-embedded ADCs.  
 ![スクリーンショット 2025-03-23 12 55 25](https://github.com/user-attachments/assets/99a0596c-992d-4f01-a69f-53b382871161)  
@@ -50,13 +51,56 @@ C24 and C25 are provided for default selection.
 ![スクリーンショット 2025-03-23 13 03 19](https://github.com/user-attachments/assets/86721ea6-78b3-45ac-9877-0fc993870da5)  
   
 A dual-color LED has been provided.  
-![スクリーンショット 2025-03-23 13 12 28](https://github.com/user-attachments/assets/03f8f9d6-f1db-4590-b31c-bae0936df467)
+![スクリーンショット 2025-03-23 13 12 28](https://github.com/user-attachments/assets/03f8f9d6-f1db-4590-b31c-bae0936df467)  
 There was some crosstalk between the MPxx GPIO pin and AUX-ADC. So you should be careful to use this LED. I wonder it must be the inside of the chip-level crosstalk.  
   
 
 ### MAIN BOARD   
-![FreeDSP-G_ImageView](https://github.com/user-attachments/assets/d23ec066-8cc3-4276-875c-eb7d2101712c)
+![FreeDSP-G_ImageView](https://github.com/user-attachments/assets/d23ec066-8cc3-4276-875c-eb7d2101712c)  
+[NAIN BOARD SCHEMATIC CIRCUIT DIAGRAM](https://github.com/freeDSP/FreeDSP-G/blob/main/kiCAD/FreeDSP-G_MAIN/FreeDSP-G_Schematic_0v2.pdf)  
+  
+**PLUG INSERTION DETECTING CIRCUIT**  
+![スクリーンショット 2025-03-23 13 54 10](https://github.com/user-attachments/assets/47036ac2-2dea-4722-880f-ec19f964e1cd)  
+Weak pull-up GPIO goes high if the phone plug is inserted.  Acknowledging those statuses, then you can mute unused inputs.
+  
+  
+**HEAD AMPLIFIER**  
+![スクリーンショット 2025-03-23 13 39 29](https://github.com/user-attachments/assets/e3873468-1c50-4a48-9ffa-26448d58635d)  
+A J-FET head amplifier circuit is provided. This circuit has high input impedance and some triode-like characteristics. If you do not like this feature, you can bypass it by moving the jumper on the J16. 
+Then the input guitar sound and Effect-return signal are converted to I2S via IC4 ADC.  
+  
+**HEADPHONES AMPLIFIER CIRCUIT**  
+![スクリーンショット 2025-03-23 14 01 10](https://github.com/user-attachments/assets/f8e7f36b-e4d0-4d7a-a37f-467c2dd5ef4c)  
+A simple Headphones driver circuit is provided.  
+  
+**POWER ON/OFF MUTE DRIVER**   
+![スクリーンショット 2025-03-23 14 08 24](https://github.com/user-attachments/assets/70ddc15b-6b91-43d9-9bab-5fea3a124744)  
+This circuit is provided to reduce the "Pop" sound on the headphones.  
+  
+**SLEFBOOT JUMPER**  
+![スクリーンショット 2025-03-23 14 17 21](https://github.com/user-attachments/assets/a60568f5-a706-4f4b-a562-663531b55965)  
+This jumper is provided for the zombie junk-code written EEPROM issues. If you face this trouble, jump this. Then reboot, erase EEPROM, and overwrite the fixed firmware. This will be the only way to recover from this trouble.
+
+**BOOT EEPROM CONFIGURATION CIRCUIT**  
+![スクリーンショット 2025-03-23 14 21 52](https://github.com/user-attachments/assets/5d7ddf63-14f3-4e8d-9eb0-a5e0ddb0795b)  
+Using I2C for programming the DSP. Normally the USB-Host device XIAO RP2040 board is connected. And it's I2C bus is connected to DSP. But if you connect the USBi to J13, an I2C path from RP2040 will be cut.  
+
+**USB AUDIO INPUT**  
+![スクリーンショット 2025-03-23 14 36 52](https://github.com/user-attachments/assets/63aa6749-95d9-4619-802d-7c66447f151a)  
+A simple low-cost USB Audio bridge is provided.  [You can drag and drop programming](https://nw-electric.way-nifty.com/blog/2024/08/post-fb8e35.html) [the firmaware](https://nw-electric.way-nifty.com/blog/files/usb_sound_card28fix_feedback_mclk_led29.uf2) which is created by Takazine as a famous blogger site master of [New Western Electric](https://nw-electric.way-nifty.com/blog/).
+ USBi emulation is not provided yet.
+
+**S/PDIF INPUT & OUTPUT**  
+![スクリーンショット 2025-03-23 14 51 48](https://github.com/user-attachments/assets/e597f728-7c56-471e-abe8-cae091fb2c5a)   
+Optical digital audio I/O is provided  
  
+**BLUETOOTH INTERFACE**
+![スクリーンショット 2025-03-23 14 54 01](https://github.com/user-attachments/assets/52289a18-a145-41ad-8343-9b0df40ed022)   
+Bluetooth connection feature will be supported soon. Currently, this block is not tested yet.
+
+
+
+
 ### STACKED
 ![FreeDSP-G_RightFrontView](https://github.com/user-attachments/assets/96aa483b-7f2d-4e0a-8c21-3e5996fd2954)
 
