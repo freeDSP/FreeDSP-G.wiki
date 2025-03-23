@@ -75,7 +75,7 @@ A simple Headphones driver circuit is provided.
   
 **POWER ON/OFF MUTE DRIVER**   
 ![スクリーンショット 2025-03-23 14 08 24](https://github.com/user-attachments/assets/70ddc15b-6b91-43d9-9bab-5fea3a124744)  
-This circuit is provided to reduce the "Pop" sound on the headphones.  
+This circuit is provided to reduce the "Pop" noise on the headphones.  
   
 **SLEFBOOT JUMPER**  
 ![スクリーンショット 2025-03-23 14 17 21](https://github.com/user-attachments/assets/a60568f5-a706-4f4b-a562-663531b55965)  
