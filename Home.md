@@ -40,6 +40,19 @@ If you create your original firmware, you can fork the branch and you'll be able
 FreeDSP-G consists of two PCBs: a "POT-SWITCH" board and a "MAIN" board.  
 ### POT-SWITCH BOARD  
 ![POT_SWITCH_TopView](https://github.com/user-attachments/assets/3f131168-a483-40ab-be9c-44a0d04b4568)
+  
+Seven rotary potentiometers have each de-multiplexed AUX-ADC paths to DSP-embedded ADCs.  
+![スクリーンショット 2025-03-23 12 55 25](https://github.com/user-attachments/assets/99a0596c-992d-4f01-a69f-53b382871161)  
+  
+Two of three foot switches have an A/B latch selector circuit to select the DSP algorithm and potentiometers.   
+The rest of the foot switch has an alternate flip-plop circuit for switching the effect on/off.
+C24 and C25 are provided for default selection.  
+![スクリーンショット 2025-03-23 13 03 19](https://github.com/user-attachments/assets/86721ea6-78b3-45ac-9877-0fc993870da5)  
+  
+A dual-color LED has been provided.  
+![スクリーンショット 2025-03-23 13 12 28](https://github.com/user-attachments/assets/03f8f9d6-f1db-4590-b31c-bae0936df467)
+There was some crosstalk between the MPxx GPIO pin and AUX-ADC. So you should be careful to use this LED. I wonder it must be the inside of the chip-level crosstalk.  
+  
 
 ### MAIN BOARD   
 ![FreeDSP-G_ImageView](https://github.com/user-attachments/assets/d23ec066-8cc3-4276-875c-eb7d2101712c)
