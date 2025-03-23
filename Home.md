@@ -87,7 +87,7 @@ Using I2C for programming the DSP. Normally the USB-Host device XIAO RP2040 boar
 
 **USB AUDIO INPUT**  
 ![スクリーンショット 2025-03-23 14 36 52](https://github.com/user-attachments/assets/63aa6749-95d9-4619-802d-7c66447f151a)  
-A simple low-cost USB Audio bridge is provided.  [You can drag and drop programming](https://nw-electric.way-nifty.com/blog/2024/08/post-fb8e35.html) [the firmaware](https://nw-electric.way-nifty.com/blog/files/usb_sound_card28fix_feedback_mclk_led29.uf2) which is created by Takazine as a famous blogger site master of [New Western Electric](https://nw-electric.way-nifty.com/blog/).
+A simple low-cost USB Audio bridge is provided.  [You can drag and drop programming](https://nw-electric.way-nifty.com/blog/2024/08/post-fb8e35.html) [the firmaware](https://nw-electric.way-nifty.com/blog/files/usb_sound_card28fix_feedback_mclk_led29.uf2) which is created by Takazine as a famous blogger site master of [New Western Elec](https://nw-electric.way-nifty.com/blog/).
  USBi emulation is not provided yet.
 
 **S/PDIF INPUT & OUTPUT**  
