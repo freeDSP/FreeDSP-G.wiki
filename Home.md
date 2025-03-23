@@ -111,7 +111,7 @@ Bluetooth connection feature will be supported soon. Currently, this block is no
 
 
 # Software
-You can access the hardware in the following chart.  
+You can access the hardware stated in the following chart.  
 <img width="1181" alt="スクリーンショット 2025-03-22 22 06 15" src="https://github.com/user-attachments/assets/d6853385-a846-46c6-8c1b-6da0f24d87fd" />
 
 
