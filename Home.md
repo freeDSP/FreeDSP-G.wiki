@@ -66,7 +66,9 @@ Weak pull-up GPIO goes high if the phone plug is inserted.  By acknowledging tho
   
 **HEAD AMPLIFIER**  
 ![スクリーンショット 2025-03-23 13 39 29](https://github.com/user-attachments/assets/e3873468-1c50-4a48-9ffa-26448d58635d)  
-A J-FET head amplifier circuit is provided. This circuit has high input impedance and some triode-like characteristics. If you do not like this feature, you can bypass it by moving the jumper on the J16. 
+A J-FET head amplifier circuit is provided. This circuit has high input impedance and some triode-like characteristics.  
+<img width="1091" alt="スクリーンショット 2025-03-26 1 14 57" src="https://github.com/user-attachments/assets/90f3388b-3112-4923-9f9b-ac3118c23082" />    
+ If you do not like this feature, you can bypass it by moving the jumper on the J16. 
 Then the input guitar sound and Effect-return signal are converted to I2S via IC4 ADC.  
   
 **HEADPHONES AMPLIFIER CIRCUIT**  
