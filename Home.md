@@ -124,7 +124,10 @@ Multiple asymmetric soft-clipping stages are provided. 2 or 3 stages are selecta
 ### Pentode Crossover distortion Generator  
 <img width="991" alt="スクリーンショット 2025-03-26 1 45 25" src="https://github.com/user-attachments/assets/66764ddc-e13a-4a05-aa0f-0ae973ec05fc" />  
 You can add a crossover distortion as you like. This will be related to the decay of the sound characteristics.  
-
+  
+### IR (Impluse Response Convoluer)  
+<img width="562" alt="スクリーンショット 2025-03-26 1 51 58" src="https://github.com/user-attachments/assets/c4822192-7f7a-4c5c-8262-0830ea599cec" />  
+You can load IR data (Text Cofficent data) files. For the cabinet and microphone sound simulation.
 
 
 
