@@ -127,6 +127,7 @@ You can add a crossover distortion as you like. This will be related to the deca
   
 ### IR (Impluse Response Convoluer)  
 <img width="562" alt="スクリーンショット 2025-03-26 1 51 58" src="https://github.com/user-attachments/assets/c4822192-7f7a-4c5c-8262-0830ea599cec" />  
+  
 You can load IR data (Text Cofficent data) files. For the cabinet and microphone sound simulation.
 
 
