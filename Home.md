@@ -106,7 +106,9 @@ Bluetooth connection feature will be supported soon. Currently, this block is no
 ### STACKED BOARDS
 ![FreeDSP-G_RightFrontView](https://github.com/user-attachments/assets/96aa483b-7f2d-4e0a-8c21-3e5996fd2954)
 
-### Enclosure Construction
+### Enclosure Construction  
+![IMG_7625](https://github.com/user-attachments/assets/8495f7f8-fa08-47aa-96f5-849f6364e3cf)  
+　　
 ![IMG_7641](https://github.com/user-attachments/assets/7021ed72-22db-4c6e-888d-2f88c96153e0)
   
 ![IMG_7642](https://github.com/user-attachments/assets/8dd69c23-bf5f-4a31-b5f9-35cc26ad950a)  
