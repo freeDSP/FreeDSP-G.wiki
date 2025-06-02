@@ -3,12 +3,12 @@ The FreeDSP-G is an ADAU1467 DSP Board, A Dedicated design for Electric Guitar P
 ![Functions_TopRearView](https://github.com/user-attachments/assets/cbe681d6-5008-46cc-8957-8b1314a00fd5)
 
 ## Project Concepts  
-The purpose of this unit is a tube guitar amplifier sound simulator. Remember this is NOT a Hi-Fi Audio product.
-Powerful and plenty of I/O embedded on the ADAU1467 realizes direct operation capabilities.
-A and B dual-mode 7 control knobs are provided on the top panel. Plus one effect control foot switch is provided.
-Plus 5 small push switches are provided to have a chance of control the sound variations. 
-Currently, only one sample DSP firmware is provided. Of course, you can re-program the DSP firmware as you like.
-If you create your original firmware, you can fork the branch and you'll be able to pull requests to the mainline. I hope many people share their ideas with this community in the future.  
+The purpose of this unit is to simulate a tube guitar amplifier sound. Remember this is NOT a Hi-Fi Audio product.
+Powerful and plenty of I/O embedded on the ADAU1467 realize direct operation capabilities.
+A and B dual-mode 7 control knobs are provided on the top panel. Plus an effect control foot switch is provided.
+Plus, 5 small push switches are provided to have a chance of controlling the sound variations. 
+Currently, only one sample DSP firmware is provided. Of course, you can reprogram the DSP firmware as you like.
+If you create your original firmware, you can fork the branch, and you'll be able to pull requests to the mainline. I hope many people share their ideas with this community in the future.  
 
 ## Features
 * A simple single DSP board concept
@@ -52,7 +52,7 @@ C24 and C25 are provided for default selection.
   
 A dual-color LED has been provided.  
 ![スクリーンショット 2025-03-23 13 12 28](https://github.com/user-attachments/assets/03f8f9d6-f1db-4590-b31c-bae0936df467)  
-There was some crosstalk between the MPxx GPIO pin and AUX-ADC. So you should be careful to use this LED. I wonder it must be the inside of the chip-level crosstalk.  
+There was some crosstalk between the MPxx GPIO pin and the AUX-ADC. So you should be careful when using this LED. I wonder if it must be the inside of the chip-level crosstalk.  
   
 
 ### MAIN BOARD   
@@ -81,15 +81,15 @@ This circuit is provided to reduce the "Pop" noise on the headphones.
   
 **SLEFBOOT JUMPER**  
 ![スクリーンショット 2025-03-23 14 17 21](https://github.com/user-attachments/assets/a60568f5-a706-4f4b-a562-663531b55965)  
-This jumper is provided for the zombie junk-code written EEPROM issues. If you face this trouble, jump this. Then reboot, erase EEPROM, and overwrite the fixed firmware. This will be the only way to recover from this trouble.
+This jumper is provided for the zombie junk-code written EEPROM issues. If you face this trouble, jump out of this. Then reboot, erase EEPROM, and overwrite the fixed firmware. This will be the only way to recover from this trouble.
 
 **BOOT EEPROM CONFIGURATION CIRCUIT**  
 ![スクリーンショット 2025-03-23 14 21 52](https://github.com/user-attachments/assets/5d7ddf63-14f3-4e8d-9eb0-a5e0ddb0795b)  
-Using I2C for programming the DSP. Normally the USB-Host device XIAO RP2040 board is connected. And its I2C bus is connected to DSP. But if you connect the USBi to J13, an I2C path from RP2040 will be cut.  
+Using I2C for programming the DSP. Normally, the USB-Host device XIAO RP2040 board is connected. And its I2C bus is connected to the DSP. But if you connect the USBi to J13, an I2C path from RP2040 will be cut.  
 
 **USB AUDIO INPUT**  
 ![スクリーンショット 2025-03-23 14 36 52](https://github.com/user-attachments/assets/63aa6749-95d9-4619-802d-7c66447f151a)  
-A simple low-cost USB Audio bridge is provided.  [You can drag and drop programming](https://nw-electric.way-nifty.com/blog/2024/08/post-fb8e35.html) [the firmaware](https://nw-electric.way-nifty.com/blog/files/usb_sound_card28fix_feedback_mclk_led29.uf2) which is created by Takazine as a famous DIY Audio Blogger site master of [New Western Elec](https://nw-electric.way-nifty.com/blog/).
+A simple, low-cost USB Audio bridge is provided.  [You can drag and drop programming](https://nw-electric.way-nifty.com/blog/2024/08/post-fb8e35.html) [the firmware](https://nw-electric.way-nifty.com/blog/files/usb_sound_card28fix_feedback_mclk_led29.uf2) which is created by Takazine as a famous DIY Audio Blogger site master of [New Western Elec](https://nw-electric.way-nifty.com/blog/).
  USBi emulation is not provided yet.
 
 **S/PDIF INPUT & OUTPUT**  
@@ -97,8 +97,10 @@ A simple low-cost USB Audio bridge is provided.  [You can drag and drop programm
 Optical digital audio I/O is provided  
  
 **BLUETOOTH INTERFACE**
-![スクリーンショット 2025-03-23 14 54 01](https://github.com/user-attachments/assets/52289a18-a145-41ad-8343-9b0df40ed022)   
-Bluetooth connection feature will be supported soon. Currently, this block is not tested yet.
+  
+<img width="879" alt="スクリーンショット 2025-06-03 0 57 12" src="https://github.com/user-attachments/assets/f9b4f809-093e-4e3b-a963-01b64dc1d691" />
+
+AAC/SBC Bluetooth connection is supported. Multifunction button acts as a pairing button(Long-push)
 
 
 
@@ -130,10 +132,10 @@ Multiple asymmetric soft-clipping stages are provided. 2 or 3 stages are selecta
 <img width="991" alt="スクリーンショット 2025-03-26 1 45 25" src="https://github.com/user-attachments/assets/66764ddc-e13a-4a05-aa0f-0ae973ec05fc" />  
 You can add a crossover distortion as you like. This will be related to the decay of the sound characteristics.  
   
-### IR (Impluse Response Convoluer)  
+### IR (Impulse Response Convolver)  
 <img width="562" alt="スクリーンショット 2025-03-26 1 51 58" src="https://github.com/user-attachments/assets/c4822192-7f7a-4c5c-8262-0830ea599cec" />  
   
-You can load IR data (Text Cofficent data) files. For the cabinet and microphone sound simulation.
+You can load IR data (Text Cofficent data) files for the cabinet and microphone sound simulation.
 
 
 
